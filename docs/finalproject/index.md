@@ -37,16 +37,30 @@ I plan to use PLA FDM printing and SLA resin printing to develop and manufacture
 
 ## Worksheet:
 
+### Feedback 1:
+
+Based on the feedback, two improvements were suggested: scaling up the design to improve fit and make it easier to use, and improving the holder's shape and geometry to better secure the jar. I addressed this feedback by scaling up the final model. Increasing the overall size helped improve the fit and made the device more practical and comfortable to use.
+<img width="686" height="197" alt="image" src="https://github.com/user-attachments/assets/95d78368-da0a-4521-8280-130f7a2e5385" />
+
+### Feedback 2:
+Based on the feedback, one suggested improvement was to add a gripping mechanism to hold the jar or lid in place. I addressed this by creating an SLA-printed component with a textured surface containing small bumps to increase friction. This helps grip smooth surfaces and prevents the jar from slipping during use, making the device more stable and easier to operate.
+<img width="656" height="222" alt="image" src="https://github.com/user-attachments/assets/d734a857-8852-452f-aaba-1bad99187538" />
+
+### Feedback 3:
+One suggested improvement was to make the device adjustable so it could accommodate different jar sizes. Unfortunately, I was unable to successfully implement an adjustable mechanism in my final design. Although I was not able to complete this improvement, it would be something I would focus on developing further if I had more time.
+<img width="621" height="164" alt="image" src="https://github.com/user-attachments/assets/e89af2f1-ff5e-4534-ac55-73681f9b52a2" />
+
+
 ## Refinement:
 Based on feedback, I decided to improve the gripping surface of the bottle holder. I created an additional SLA-printed component with small bumps on the ends to increase friction. These bumps are designed to help the pusher hold smooth-surface bottles and cans in place and prevent them from slipping during use.
 
 This improvement should make the device more stable and reliable while allowing the user to open containers more easily.
 <img width="512" height="822" alt="image" src="https://github.com/user-attachments/assets/6a13b3de-50a1-4c51-8377-81f5f111d8ec" />
 
-
-
 ## Presentation:
 <img width="1263" height="712" alt="image" src="https://github.com/user-attachments/assets/59d360b0-c817-4775-87fe-e4ebe6c606ee" />
+<img width="3024" height="4032" alt="IMG_6921" src="https://github.com/user-attachments/assets/64ad8ae4-0c2a-4d31-bf9a-2963a180c323" />
+
 
 ## Final Video:
 [Video](https://your-video-link-here)
