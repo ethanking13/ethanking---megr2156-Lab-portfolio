@@ -2,6 +2,47 @@
 
 ## Research:
 
+### SLA Shrinkage and Dimensional Accuracy
+
+SLA printing uses liquid resin that hardens when exposed to light. After printing, the part may go through a post-curing process to improve its strength and stiffness. During post-curing, the resin can shrink slightly as the polymer structure becomes more tightly bonded.
+
+According to Formlabs, shrinkage depends on the resin and post-curing process. Formlabs uses material-specific print settings to compensate for expected shrinkage.
+
+### Typical Shrinkage and Dimensional Accuracy
+
+Formlabs provides typical dimensional tolerances for the Form 4 printer generation:
+
+- Features from 1–30 mm: ±0.15% (minimum ±0.02 mm).
+- Features from 31–80 mm: ±0.2% (minimum ±0.06 mm).
+- Features from 81–150 mm: ±0.3% (minimum ±0.15 mm).
+
+These values are dimensional tolerances, not actual shrinkage percentages. The published testing was performed using Grey Resin, so results may vary with Clear Resin.
+
+### Strategies to Reduce Shrinkage Issues
+
+- Use the recommended PreForm settings for the selected resin.
+- Follow the recommended washing and post-curing procedures.
+- Allow enough clearance where the printed component attaches to another part.
+- Make sure small raised details are large enough to print accurately.
+- Test the printed component and check its dimensions before final assembly.
+
+Different SLA resins can have different dimensional behaviors, so material-specific settings and testing are important.
+
+### Effect on My Prototype
+
+I used SLA printing to manufacture a small square component that attaches to the end of my can opener. This component has small raised bumps on its surface to increase friction and help hold smooth jars and cans in place during use.
+
+Shrinkage could affect the overall dimensions of the square and how it fits onto the end of the device. It could also affect the small raised bumps that create the gripping surface. If these features printed smaller than intended, they might not provide as much friction as designed.
+
+To reduce these issues, I used the recommended PreForm settings and considered dimensional accuracy when designing the component. Checking the fit and surface features after printing helped ensure that the component could perform its intended function.
+
+### Sources
+
+1. [Formlabs - Introduction to Post-Curing Prints](https://formlabs.com/support/Introduction-to-Post-Curing-Prints/)
+2. [Formlabs - Form 4 Design Guide](https://formlabs.com/global/white-papers/form-4-design-guide/)
+3. [Formlabs - Design Specifications for Form 4 Models](https://formlabs.com/support/Design-specifications-for-3D-models-Form-4-generation/)
+4. [Formlabs - Clear Resin](https://formlabs.com/global/products/clear-resin/)
+
 ## Problem Definition:
 
 ### 1. Difficulty Opening Jars and Containers
@@ -31,7 +72,7 @@ I plan to use PLA FDM printing and SLA resin printing to develop and manufacture
 <img width="3024" height="4032" alt="IMG_6995" src="https://github.com/user-attachments/assets/1741a6e4-8f3b-4a79-8969-12c8df94be62" />
 
 ## Video Explanation:
-[Video](https://your-video-link-here)
+[Video]([https://your-video-link-here](https://drive.google.com/drive/folders/1sT8s3k0GitHKCTHIeASPtcOPtB4IMX0B?usp=sharing))
 
 # Week 2: Prototype Refinement & Final Presentation:
 
@@ -63,5 +104,5 @@ This improvement should make the device more stable and reliable while allowing 
 
 
 ## Final Video:
-[Video](https://your-video-link-here)
+[Video]([https://your-video-link-here](https://drive.google.com/drive/folders/1GZ9wTHTwv7WDTK-pfksJv_EHNycFBDaV?usp=sharing))
 
