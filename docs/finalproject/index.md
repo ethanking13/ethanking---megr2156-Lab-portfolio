@@ -29,13 +29,27 @@ I plan to use PLA FDM printing and SLA resin printing to develop and manufacture
 
 ## Concept Development:
 <img width="1495" height="1006" alt="IMG_0475" src="https://github.com/user-attachments/assets/41f8927b-8cb3-4610-8d39-fd4863ca6a65" />
-<img width="678" height="646" alt="Screenshot 2026-12-09 143128" src="https://github.com/user-attachments/assets/f680a55b-ce27-4779-a5b3-122d24ef8f7c" />
-<img width="467" height="552" alt="Screenshot 2026-12-09 143206" src="https://github.com/user-attachments/assets/a4600b83-6d1b-482d-9bd6-65072d401ec0" />
 
 ## Testing Critical Features:
+<img width="3024" height="4032" alt="IMG_6995" src="https://github.com/user-attachments/assets/1741a6e4-8f3b-4a79-8969-12c8df94be62" />
 
-## Video Presentation:
+## Video Explanation:
+[Video](https://your-video-link-here)
 
-## Small Group Presentation/Worksheet:
+# Week 2: Prototype Refinement & Final Presentation:
+
+## Worksheet:
 
 ## Refinement:
+Based on feedback, I decided to improve the gripping surface of the bottle holder. I created an additional SLA-printed component with small bumps on the ends to increase friction. These bumps are designed to help the pusher hold smooth-surface bottles and cans in place and prevent them from slipping during use.
+
+This improvement should make the device more stable and reliable while allowing the user to open containers more easily.
+
+
+
+## Presentation:
+<img width="1263" height="712" alt="image" src="https://github.com/user-attachments/assets/59d360b0-c817-4775-87fe-e4ebe6c606ee" />
+
+## Final Video:
+[Video](https://your-video-link-here)
+
