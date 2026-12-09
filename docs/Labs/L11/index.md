@@ -6,42 +6,36 @@
 
 ## Preprocessing and 3D Printing:
 
-# SLA Printing Documentation
-
-## 1. Machine and Material
+## Machine and Material
 - **Printer:** Formlabs Form 4 (Mature Impala)
 - **Resin:** Clear Resin
 
-## 2. Build Orientation
+## Build Orientation
 The parts were positioned at approximately a 30-degree angle on the build plate. This orientation was selected to reduce large flat contact areas and allow supports to hold the parts during printing.
 
-## 3. Build Plate Layout
+## Build Plate Layout
 Only my snap-fit components were placed on the build plate. No other student parts were included in the print.
 
-## 4. Support Strategy
+## Support Strategy
 Automatic supports were generated using PreForm. These supports helped hold the parts in place during printing and prevent movement or printing failures.
 
-## 5. Wall Thickness and Clearance
+## Wall Thickness and Clearance
 Wall thickness and snap-fit clearance were not recorded separately for this section.
 
-## 6. Isotropic vs. Anisotropic
+## Isotropic vs. Anisotropic
 SLA resin is generally considered more isotropic than FDM-printed parts because it does not have the same pronounced differences in strength between print directions. The parts were printed at an angle of approximately 30 degrees.
 
-## 7. Slicer Settings
+## Slicer Settings
 - **Slicer:** Formlabs PreForm
 - **Layer Height:** 0.050 mm (50 microns)
 - **Support Generation:** Automatic
 - **Build Orientation:** Approximately 30 degrees
 
-## 8. Print Time and Build Volume
+## Print Time and Build Volume
 - **Print Time:** 1 hour and 18 minutes
 - **Build Volume:** 18.84 mL
 
-## 9. Print Setup Images
-- **Figure 1:** PreForm screenshot showing the build orientation.
-- **Figure 2:** PreForm screenshot showing automatic support placement.
-- **Figure 3:** PreForm screenshot showing layer height, estimated print time, and material usage.
-- **Figure 4:** Photograph of the completed SLA-printed snap-fit components.
+<img width="935" height="438" alt="Screenshot 2026-11-09 185207" src="https://github.com/user-attachments/assets/a6a75c23-90a2-4669-9b68-fb47fa62b779" />
 
 ## Post-Processing:
 <img width="3024" height="4032" alt="IMG_6873" src="https://github.com/user-attachments/assets/cd8f3e17-fbcb-4e0b-b170-e0b359b942d5" />
