@@ -109,7 +109,5 @@ The project took approximately 5 hours from start to finish. I spent 1 hour on r
 My biggest mistake was with the CAD model itself. I struggled to get the dimensions and geometry correct so that the drawer and mounting bracket would fit together properly. I found the issues by repeatedly checking the model and realizing that certain dimensions and features were interfering with each other. I fixed these problems by making adjustments to the geometry and dimensions until both components fit and functioned as intended.
 
 ## 3. Tolerances
-
-## 3. Tolerances
 The clearances on my first print worked as intended. The drawer fit properly inside the mounting bracket and was able to slide in and out without binding. I would keep the same clearances for future prints because the initial dimensions provided a successful fit. No additional tolerance adjustments were necessary.
 
