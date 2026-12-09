@@ -29,6 +29,8 @@ I plan to use PLA FDM printing and SLA resin printing to develop and manufacture
 
 ## Concept Development:
 <img width="1495" height="1006" alt="IMG_0475" src="https://github.com/user-attachments/assets/41f8927b-8cb3-4610-8d39-fd4863ca6a65" />
+<img width="678" height="646" alt="Screenshot 2026-12-09 143128" src="https://github.com/user-attachments/assets/f680a55b-ce27-4779-a5b3-122d24ef8f7c" />
+<img width="467" height="552" alt="Screenshot 2026-12-09 143206" src="https://github.com/user-attachments/assets/a4600b83-6d1b-482d-9bd6-65072d401ec0" />
 
 ## Testing Critical Features:
 
