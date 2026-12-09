@@ -44,6 +44,7 @@ I plan to use PLA FDM printing and SLA resin printing to develop and manufacture
 Based on feedback, I decided to improve the gripping surface of the bottle holder. I created an additional SLA-printed component with small bumps on the ends to increase friction. These bumps are designed to help the pusher hold smooth-surface bottles and cans in place and prevent them from slipping during use.
 
 This improvement should make the device more stable and reliable while allowing the user to open containers more easily.
+<img width="512" height="822" alt="image" src="https://github.com/user-attachments/assets/6a13b3de-50a1-4c51-8377-81f5f111d8ec" />
 
 
 
