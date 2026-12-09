@@ -49,7 +49,7 @@ This mechanism uses folded origami structures and air pressure to control the mo
 
 
 
-# 3D-Printed Drawer Design Process
+## Design:
 
 ## 1. Purpose
 - The purpose of my design is to create a functional 3D-printed drawer that slides in and out of a mounting bracket attached to a desk.
