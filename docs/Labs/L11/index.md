@@ -1,9 +1,72 @@
 # A11 – Snap Fit Design for SLA
 
 ## Snap Fit Research and Modeling Principles:
+## 1. Key Design Principles
+
+My design uses a cantilever-style snap-fit inspired by a simple plastic buckle. It uses two flexible arms that deflect during assembly and then return toward their original positions once they reach the locking area.
+
+According to the *Snap-Fit Joints for Plastics: A Design Guide* (pages 3–4), snap-fit joints work by temporarily deflecting a hook or other protruding feature so it can catch inside an undercut on the mating component. The guide identifies cantilever snap-fits as a design where the load is mainly caused by bending.
+
+Important design principles include:
+- **Deflection:** The arms must bend enough to pass the mating feature without breaking.
+- **Undercut:** The hook must catch inside the mating component to keep the parts connected.
+- **Stress concentration:** The base of the arms experiences the most bending stress.
+- **Root radius:** Rounded corners help reduce stress concentrations.
+- **Arm thickness and length:** These dimensions affect flexibility and the force required for assembly.
+
+## 2. Annotated Sketches and Diagrams
+
+**Figure 1: Deflection and Undercut**
+
+The two arms bend outward during assembly so the hooks can pass the mating features. Once they reach the locking area, the arms return toward their original positions and secure the components.
+
+**Figure 2: Stress Concentration and Root Radius**
+
+The highest bending stress occurs near the base of the flexible arms. Rounded corners at the base help reduce stress concentrations and lower the chance of cracking.
+
+**Figure 3: Arm Thickness and Flexibility**
+
+The thickness and length of the arms affect how easily they bend. Thinner or longer arms generally allow more deflection, while thicker or shorter arms are stiffer.
+
+## 3. Mechanical Principles
+
+**Deflection and Permissible Strain:**
+
+When the snap-fit arms bend during assembly, they experience strain. The arms must be able to deflect enough to connect without exceeding the material's allowable strain. A longer arm generally allows more deflection with less strain.
+
+**Undercut and Mating Force:**
+
+The undercut determines how far the arms must deflect before the hooks can lock into place. A larger undercut generally requires more deflection and increases the force needed for assembly. The shape of the hook also affects how easily the components connect and separate.
+
+**Stiffness and Geometry:**
+
+The length and thickness of the arms determine their stiffness. Thinner and longer arms are more flexible, while thicker and shorter arms require more force to bend. The geometry must balance flexibility with enough strength to keep the two components connected.
+
+## 4. Application to My Design
+
+My design was inspired by a simple plastic buckle mechanism that uses two flexible arms to create a secure connection. I applied the cantilever snap-fit principles by designing two arms that deflect during assembly and lock into a designated area. The goal was to create a connection that could be assembled without additional hardware while maintaining a secure fit.
+
+## 5. SLA Resin Properties
+
+SLA Standard Resin is relatively stiff and brittle compared to materials such as PLA and PETG. Because of this, the snap-fit arms cannot bend as much without risking cracks or failure. This made it important to consider the arm dimensions, undercut size, and clearance when designing the mechanism. The geometry needed to allow enough movement for assembly without putting too much stress on the resin.
+
+## 6. References
+
+1. Covestro. *Snap-Fit Joints for Plastics: A Design Guide.*
+   - Pages 3–4: General snap-fit principles and types of snap joints.
+   - Pages 5–6: Cantilever snap-fit examples.
+   - Figure 1–4: Cantilever snap-fit applications.
+
+2. Qmolding. *3D Printing Interlocking Parts.*
+   - Discusses interlocking joints, printing technologies, and the benefits of separable 3D-printed components.
+   - https://qmolding.com/3d-printing-interlocking-parts/
+
+3. Formlabs. *How to Design and 3D Print Snap-Fit Joints.*
+   - https://formlabs.com/blog/designing-3d-printed-snap-fit-enclosures/
 
 ## Snap Fit CAD Design:
-### Design Intent
+### Design Intent/Funciton
+My design was inspired by a simple plastic buckle mechanism, where two flexible arms deflect outward during assembly and then return to their original positions once they reach the designated locking area. The hook geometry was designed to allow the arms to slide into place while creating a secure connection between the two components. The goal was to create a simple, reliable snap-fit that could be assembled without additional hardware while still allowing the two parts to remain securely connected.
 
 ### Clip
 <img width="795" height="815" alt="Screenshot 2026-12-09 114310" src="https://github.com/user-attachments/assets/82cddf07-c3ab-4e4c-b65c-78a255c0444c" />
