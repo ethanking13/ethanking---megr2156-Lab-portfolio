@@ -86,13 +86,18 @@ This mechanism uses folded origami structures and air pressure to control the mo
 - **Reason:** Allows the design to fit the desk and drawer dimensions without requiring additional structural components.
 
 ## 5. Captioned Images
+<img width="1565" height="728" alt="Screenshot 2026-12-08 230018" src="https://github.com/user-attachments/assets/19f1cdde-cf89-49df-97af-f5b062295940" />
+<img width="1097" height="745" alt="Screenshot 2026-12-08 230052" src="https://github.com/user-attachments/assets/e4d5263b-51a0-470e-833f-17efe078b323" />
+<img width="1083" height="681" alt="Screenshot 2026-12-08 230034" src="https://github.com/user-attachments/assets/f3e34a18-a415-45b8-8899-73b86a6f2fe1" />
+<img width="1237" height="670" alt="Screenshot 2026-12-08 230123" src="https://github.com/user-attachments/assets/9b1a50d9-d130-4064-980c-7361701c63fe" />
+<img width="1261" height="638" alt="Screenshot 2026-12-08 230135" src="https://github.com/user-attachments/assets/4fc47819-fb0e-4e42-9725-7e3070350783" />
+<img width="1193" height="615" alt="Screenshot 2026-12-08 230148" src="https://github.com/user-attachments/assets/13aeb273-5835-49b4-8322-3f5983345f8c" />
 
-1. **Figure 1:** Isometric view of the complete drawer and mounting bracket assembly.
-2. **Figure 2:** Exploded view showing the two separate components.
-3. **Figure 3:** Close-up showing the sliding interface and clearance.
-4. **Figure 4:** Photograph of the completed 3D-printed drawer attached to the desk.
 
 ## 3D Print:
+<img width="3024" height="4032" alt="IMG_6970" src="https://github.com/user-attachments/assets/4eea57a9-1d18-48de-9a49-2926eef619d1" />
+<img width="3024" height="4032" alt="IMG_6972" src="https://github.com/user-attachments/assets/bbc0fbab-1ace-4fe2-9495-84bfd642757a" />
+<img width="3024" height="4032" alt="IMG_6971" src="https://github.com/user-attachments/assets/4a99d624-82ae-4894-9c03-2ef6a7610764" />
 
 
 ## Lesson Learned:
