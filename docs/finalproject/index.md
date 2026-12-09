@@ -17,14 +17,11 @@ People with limited mobility or shorter reach may struggle to retrieve objects f
 People with limited hand mobility or only one usable arm may struggle to carry multiple everyday items at once. Carrying groceries, drinks, or personal belongings can become difficult while maintaining balance or using a wheelchair, walker, or other mobility aid.
 
 ## Problem Selection:
-## Selected Problem: Difficulty Opening Jars and Containers
-
-I chose to focus on the difficulty people with limited hand strength, arthritis, or reduced mobility experience when opening jars and containers. Many containers require a strong grip and the ability to twist with both hands, which can make a simple everyday task challenging.
+I chose to focus on the people with limited hand strength, arthritis, or reduced mobility experience when opening jars and containers. Many containers require a strong grip and the ability to twist with both hands, which can make a simple everyday task challenging.
 
 I want to solve this problem because I was inspired by a Braille money clip project that a previous student created. I liked how their design used engineering and manufacturing to create something that could genuinely help someone in their everyday life. I wanted my project to have a similar purpose by creating a device that makes a common task easier and gives people more independence.
 
-## Manufacturing Approach
-
+## Manufacturing Approach:
 I plan to use PLA FDM printing and SLA resin printing to develop and manufacture my design. These processes will allow me to create, test, and improve different shapes and features to find a solution that is functional, affordable, and easy to use.
 
 ## Concept Development:
