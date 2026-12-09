@@ -1,7 +1,7 @@
 # A11 – Snap Fit Design for SLA
 
 ## Snap Fit Research and Modeling Principles:
-## 1. Key Design Principles
+## Key Design Principles
 
 My design uses a cantilever-style snap-fit inspired by a simple plastic buckle. It uses two flexible arms that deflect during assembly and then return toward their original positions once they reach the locking area.
 
@@ -14,19 +14,11 @@ Important design principles include:
 - **Root radius:** Rounded corners help reduce stress concentrations.
 - **Arm thickness and length:** These dimensions affect flexibility and the force required for assembly.
 
-## 2. Annotated Sketches and Diagrams
+## Annotated Sketches and Diagrams
 
-**Figure 1: Deflection and Undercut**
+<img width="336" height="205" alt="image" src="https://github.com/user-attachments/assets/be6d1cd6-bd5d-4449-b5b9-f7f24a5eed31" />
+<img width="381" height="198" alt="image" src="https://github.com/user-attachments/assets/1f412e7f-44bc-4e68-a68d-5f53e60706db" />
 
-The two arms bend outward during assembly so the hooks can pass the mating features. Once they reach the locking area, the arms return toward their original positions and secure the components.
-
-**Figure 2: Stress Concentration and Root Radius**
-
-The highest bending stress occurs near the base of the flexible arms. Rounded corners at the base help reduce stress concentrations and lower the chance of cracking.
-
-**Figure 3: Arm Thickness and Flexibility**
-
-The thickness and length of the arms affect how easily they bend. Thinner or longer arms generally allow more deflection, while thicker or shorter arms are stiffer.
 
 ## 3. Mechanical Principles
 
